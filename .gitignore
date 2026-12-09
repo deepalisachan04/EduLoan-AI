@@ -1,0 +1,11 @@
+.venv/
+venv/
+myenv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+*.sqlite3
