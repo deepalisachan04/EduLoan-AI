@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: deepali-eduloan-ai
+    runtime: docker
+    plan: free
+    autoDeployTrigger: off
+    healthCheckPath: /api/health
