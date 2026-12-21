@@ -1,5 +1,9 @@
 # 🎓 EduLoan AI — Intelligent Education Loan Advisory Platform
 
+**[Open EduLoan AI on Render](https://deepali-eduloan-ai.onrender.com)**
+
+Try the repayment calculator, historical lender screening and document checklist. The application tracker stores entries in this browser. Use sample data only. Gemini features are disabled on this public deployment. The free service can take about a minute to wake up.
+
 **[Compare loan terms in the browser calculator](https://deepali-sachan-projects.lushjaguar512.chatgpt.site/#eduloan)**
 
 EduLoan AI helps students compare repayment scenarios and identify lender criteria to verify. A Next.js dashboard connects to Flask for repayment calculations, historical comparisons and optional Gemini chat. Research searches locally supplied text. No policy corpus ships with the app.
