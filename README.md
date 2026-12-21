@@ -1,5 +1,7 @@
 # 🎓 EduLoan AI — Intelligent Education Loan Advisory Platform
 
+EduLoan AI helps students compare repayment scenarios and identify lender criteria to verify. A Next.js dashboard connects to Flask for repayment calculations, historical comparisons and optional Gemini chat. Research searches locally supplied text. No policy corpus ships with the app.
+
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=nextdotjs)
@@ -78,7 +80,7 @@ The backend computes screening results and retrieves relevant policy passages be
 ## Project structure
 
 ```text
-Loan-Counselor-Agent-main/
+EduLoan-AI/
 ├── backend/
 │   ├── app.py                   # Flask API routes
 │   ├── loan_counselor_agent.py  # Gemini integration and chat memory
